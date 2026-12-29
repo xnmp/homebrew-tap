@@ -1,6 +1,6 @@
 cask "tauri-explorer" do
-  version "0.59.0"
-  sha256 "b125b70371e2a6d1e34bee21d8fbcbacc4f83391973b6a7fe11abb494071d5cb"
+  version "0.60.0"
+  sha256 "a3ba60725c48302e85d0be0687502ef72237f7a444d9c21fb05cbb0cedc26932"
 
   url "https://github.com/xnmp/tauri-explorer/releases/download/v#{version}/tauri-explorer_#{version}_aarch64.dmg"
   name "Tauri Explorer"
